@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.qordjr2037-ctrl/essay-rubric-grader-mcp",
+  "title": "GradeMate \u2014 Essay Rubric Grader & Comment Bank",
+  "description": "Offline 4-criterion essay rubric scorer, teacher comment bank generator, and class grade calibrator.",
+  "repository": {
+    "url": "https://github.com/qordjr2037-ctrl/essay-rubric-grader-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/qordjr2037-ctrl/essay-rubric-grader-mcp/releases/download/v1.0.0/essay-rubric-grader-mcp-1.0.0.mcpb",
+      "fileSha256": "d2c6fef6076ad4f789a4c68cf52919c07d588e3e1a6326ef4fe43906490c5f3f",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

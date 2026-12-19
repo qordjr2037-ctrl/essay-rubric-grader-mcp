@@ -1,0 +1,17 @@
+{
+  "name": "essay-rubric-grader-mcp",
+  "version": "1.0.0",
+  "description": "Offline essay rubric grader, reusable teacher comment bank generator, and class grade calibration MCP server.",
+  "main": "bin/essay-rubric-grader-mcp.js",
+  "bin": {
+    "essay-rubric-grader-mcp": "bin/essay-rubric-grader-mcp.js"
+  },
+  "scripts": {
+    "test": "node test.js"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/qordjr2037-ctrl/essay-rubric-grader-mcp"
+  }
+}
